@@ -71,6 +71,14 @@ export const projects: ProjectRow[] = [
     href: "https://cratedig.forbiddenfruitsound.com/",
   },
   {
+    date: "SEP 01, 2026",
+    dateISO: "2026-09-01",
+    title: "Life by Design",
+    description:
+      "An interactive workshop for imagining possible futures and choosing what to try next.",
+    href: "https://life-by-design-pearl.vercel.app/",
+  },
+  {
     date: "AUG 12, 2026",
     dateISO: "2026-08-12",
     title: "Wireframe",

@@ -6,6 +6,7 @@ import wireframe from "@/assets/projects/wireframe.jpg";
 import cardiac from "@/assets/projects/cardiac.jpg";
 import synth from "@/assets/projects/synth.jpg";
 import cratedig from "@/assets/projects/cratedig.jpg";
+import lifebydesign from "@/assets/projects/lifebydesign.jpg";
 
 export const profile = {
   name: "John Min",
@@ -128,6 +129,17 @@ export const projectItems: ProjectItem[] = [
     group: "Music experiments",
     image: cratedig,
     imageAlt: "Crate Dig visual music discovery interface mapping a DJ library by sound",
+  },
+  {
+    title: "Life by Design",
+    description:
+      "An interactive workshop for imagining possible futures and choosing what to try next.",
+    tags: ["WORKSHOP", "INTERACTION", "FUTURES"],
+    status: "LIVE",
+    url: "https://life-by-design-pearl.vercel.app/",
+    group: "Music experiments",
+    image: lifebydesign,
+    imageAlt: "Life by Design interactive futures workshop interface",
   },
 ];
 
