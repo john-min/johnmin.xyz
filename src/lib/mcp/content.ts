@@ -91,4 +91,14 @@ export const projects: Project[] = [
     group: "Music experiments",
     accent: "primary",
   },
+  {
+    title: "Life by Design",
+    description:
+      "An interactive workshop for imagining possible futures and choosing what to try next.",
+    tags: ["Workshop", "Interaction", "Futures"],
+    status: "Live",
+    url: "https://life-by-design-pearl.vercel.app",
+    group: "Music experiments",
+    accent: "accent",
+  },
 ];
