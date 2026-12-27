@@ -21,6 +21,20 @@ export type WritingRow = {
 
 export const writing: WritingRow[] = [
   {
+    date: "DEC 22, 2026",
+    dateISO: "2026-12-22",
+    title: "Capital Singularity, Pt II: Great Rewiring",
+    dek: "The infrastructure outlives the investment thesis",
+    href: "https://johnmin.substack.com/p/capital-singularity-pt-ii-great-rewiring",
+  },
+  {
+    date: "OCT 30, 2026",
+    dateISO: "2026-10-30",
+    title: "Capital Singularity, Pt I: Machine Economy",
+    dek: "We can finance the AI boom. Can we actually build it?",
+    href: "https://johnmin.substack.com/p/the-capital-singularity-part-i-one",
+  },
+  {
     date: "JUL 23, 2026",
     dateISO: "2026-07-23",
     title: "Notes from Nairobi",

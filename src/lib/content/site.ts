@@ -25,6 +25,20 @@ export type Essay = {
 
 export const essays: Essay[] = [
   {
+    title: "Capital Singularity, Pt II: Great Rewiring",
+    subtitle: "The infrastructure outlives the investment thesis",
+    date: "December 22, 2026",
+    dateISO: "2026-12-22",
+    url: "https://johnmin.substack.com/p/capital-singularity-pt-ii-great-rewiring",
+  },
+  {
+    title: "Capital Singularity, Pt I: Machine Economy",
+    subtitle: "We can finance the AI boom. Can we actually build it?",
+    date: "October 30, 2026",
+    dateISO: "2026-10-30",
+    url: "https://johnmin.substack.com/p/the-capital-singularity-part-i-one",
+  },
+  {
     title: "Notes from Nairobi",
     subtitle: "How Nairobi moves money and builds the show",
     date: "July 23, 2026",
